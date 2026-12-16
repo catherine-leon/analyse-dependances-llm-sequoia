@@ -1,0 +1,5 @@
+,système,mesure,score,IC 95 % bas,IC 95 % haut
+0,Qwen_LoRA,UAS,86.88,85.42,88.19
+1,Qwen_LoRA,LAS,83.39,81.92,84.75
+2,UDPipe2,UAS,95.75,95.13,96.33
+3,UDPipe2,LAS,94.49,93.84,95.12

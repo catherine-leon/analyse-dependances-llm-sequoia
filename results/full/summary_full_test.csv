@@ -1,0 +1,3 @@
+system,UAS,LAS,UAS_strict,LAS_strict,valid_trees_%
+Qwen_LoRA,86.88,83.39,83.02,79.73,97.15
+UDPipe2,95.75,94.49,95.75,94.49,100.0

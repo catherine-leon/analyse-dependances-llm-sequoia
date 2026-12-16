@@ -1,0 +1,7 @@
+,UDPipe2,Qwen_zero-shot,Qwen_few-shot,Qwen_LoRA
+IDs incorrects,0,90,31,1
+nombre de racines,0,6,28,0
+ok,100,2,14,97
+racine mal étiquetée,0,1,6,0
+relation inconnue,0,1,14,1
+tête invalide,0,0,7,1

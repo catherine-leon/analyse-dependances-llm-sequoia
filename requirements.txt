@@ -1,0 +1,14 @@
+# Expérience : versions utilisées sur le serveur (Python 3.9)
+torch==2.8.0
+transformers==4.57.6
+peft==0.17.1
+accelerate==1.10.1
+conllu==6.1.1
+pandas==2.3.3
+numpy==2.0.2
+requests==2.32.5
+
+# Analyse, graphiques et tests (testés avec Python 3.13 : scipy 1.18, matplotlib 3.11, pytest 9)
+scipy
+matplotlib
+pytest

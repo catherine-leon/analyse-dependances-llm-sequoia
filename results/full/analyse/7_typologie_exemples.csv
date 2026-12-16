@@ -1,0 +1,31 @@
+type,text,form,gold_head,gold_rel,pred_head,pred_rel
+A1. Rattachement du groupe prépositionnel,L'audience devrait durer jusqu'au 31 octobre 2006.,octobre,31,nmod,jusqu',obl:arg
+A1. Rattachement du groupe prépositionnel,à conserver au réfrigérateur (entre 2 °C et 8 °C).,°C,conserver,obl:mod,réfrigérateur,nmod
+A1. Rattachement du groupe prépositionnel,il faut que l'Union européenne gère les budgets nationaux pour la recherche spatiale.,recherche,budgets,nmod,gère,obl:mod
+A1. Rattachement du groupe prépositionnel,"Pour soutenir ""le chef"", comme l'explique un des démissionnaires.",démissionnaires,un,nmod,explique,obl:agent
+A1. Rattachement du groupe prépositionnel,"Pour toutes questions supplémentaires quant à l'utilisation de ce produit, contacter votre médecin.",utilisation,quant,obl:arg,questions,nmod
+A2. Portée de la coordination,Précautions particulières d'élimination et manipulation,manipulation,élimination,conj,Précautions,conj
+A2. Portée de la coordination,DATE DE PREMIERE AUTORISATION / DE RENOUVELLEMENT DE L'AUTORISATION,RENOUVELLEMENT,AUTORISATION,conj,AUTORISATION,nmod
+A2. Portée de la coordination,Ils étaient tous coupables ou aucun ne l'était.,l',coupables,conj,ne,fixed
+A2. Portée de la coordination,"Philippe Rochot, Georges Hansen, Aurel Cornéa et Jean-Louis Normandin.",Aurel,Philippe,conj,Philippe,nmod
+A2. Portée de la coordination,"Philippe Rochot, Georges Hansen, Aurel Cornéa et Jean-Louis Normandin.",Georges,Philippe,conj,Philippe,nmod
+B1. Expressions figées,"A partir de ce moment, toutes les traces seront perdues.",partir,A,fixed,perdues,advcl
+B1. Expressions figées,(2) Y compris fractures cliniques dorsales et fractures cliniques vertébrales lombaires,compris,Y,fixed,fractures,case
+B1. Expressions figées,présentant une hypertension sévère non contrôlée et/ou une endocardite bactérienne subaiguë.,/,et,fixed,endocardite,case
+B1. Expressions figées,C'est pourquoi nous ne soumettrons pas aujourd'hui cette résolution au vote.,est,C',fixed,soumettrons,cop
+B1. Expressions figées,présentant une hypertension sévère non contrôlée et/ou une endocardite bactérienne subaiguë.,ou,et,fixed,/,fixed
+B2. Causative faire + infinitif,Le comédien a fait participer les enfants au spectacle.,comédien,participer,nsubj:caus,fait,nsubj
+B2. Causative faire + infinitif,Le comédien a fait participer les enfants au spectacle.,fait,participer,aux:caus,ROOT,root
+B2. Causative faire + infinitif,"L'état de ces dernières a fait dépêcher sur place des ambulances des pompiers de Montreux-Château, d'Alkirch et de Dannemarie ainsi que les Samu du Haut-Rhin et du Territoire de Belfort.",état,dépêcher,nsubj:caus,fait,nsubj
+B2. Causative faire + infinitif,"L'état de ces dernières a fait dépêcher sur place des ambulances des pompiers de Montreux-Château, d'Alkirch et de Dannemarie ainsi que les Samu du Haut-Rhin et du Territoire de Belfort.",fait,dépêcher,aux:caus,ROOT,root
+B2. Causative faire + infinitif,"En délibérant, l'assemblée a accepté la proposition du maire et l'a chargé de faire établir par les services de la DDE un dossier de demande de subvention dans le cadre de la répartition des amendes de police 1999.",faire,établir,aux:caus,chargé,xcomp
+B3. Copule être,- Aclasta 5 mg solution pour perfusion est prête à l'emploi.,est,prête,cop,prête,aux:pass
+B3. Copule être,"Je suis peut-être têtu, mais c'est ce que je crois sincèrement.",est,ce,cop,crois,cop
+B3. Copule être,C'est dans une aisance toute naturelle que les élèves apprentis-acteurs ont joué.,est,aisance,cop,joué,aux:tense
+B3. Copule être,"Pour être précis, c'est autour de 1950 que la société d'aviculture de Belfort a vraiment pris sa réelle importance, avec la présidence de Claude Simon.",est,autour,cop,pris,aux:tense
+B3. Copule être,"En 1981, cette affaire pourrait être une des causes de la défaite de Valéry Giscard d'Estaing face au candidat du parti socialiste François Mitterrand.",être,une,cop,de,cop
+C. Il personnel ou impersonnel,Il sera donc limité de mars à octobre à raison d'un passage par mois.,Il,limité,nsubj:pass,limité,expl:subj
+C. Il personnel ou impersonnel,"Il n'en justifie pas moins le décret du 13 juillet 2000 qui ""crée bien un dispositif particulier"".",Il,justifie,nsubj,justifie,expl:subj
+C. Il personnel ou impersonnel,Le Conseil a bien sûr fait preuve de générosité en ce sens qu'il a confié la gestion et le fonctionnement technique à la Commission.,il,confié,nsubj,confié,expl:subj
+C. Il personnel ou impersonnel,"Bien sûr, je ne néglige pas l'aspect financier, mais il n'est pas le seul élément que j'ai pris en compte "".",il,élément,nsubj,élément,expl:subj
+C. Il personnel ou impersonnel,"- Jacques Morisson : Capitaine de vaisseau de la marine française, il était négociateur du volet technique de la vente des frégates à Taiwan.",il,négociateur,nsubj,négociateur,expl:subj
