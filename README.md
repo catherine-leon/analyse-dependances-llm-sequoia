@@ -1,4 +1,5 @@
-# Analyse en dépendances du français avec un LLM : prompting et fine-tuning LoRA
+# Évaluation d'un LLM pour l'analyse syntaxique en dépendances du français : comparaison du prompting et du fine-tuning LoRA
+
 
 Projet du cours *Syntaxe et sémantique* (M2 Industries de la langue, Université Grenoble Alpes, 2026).
 Auteure : Ekaterina Leonova.
